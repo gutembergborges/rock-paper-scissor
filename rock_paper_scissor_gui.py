@@ -12,6 +12,7 @@ class RockPaperScissorGame:
         # Game variables
         self.player_score = 0
         self.computer_score = 0
+        self.ties_score = 0
         self.choices = ['rock', 'paper', 'scissor']
         
         # Create GUI elements
@@ -76,6 +77,31 @@ class RockPaperScissorGame:
             fg="#e74c3c"
         )
         self.computer_score_label.pack(side=tk.LEFT, padx=5)
+
+        tk.Label(
+            score_frame,
+            text="|",
+            font=score_font,
+            bg="#2c3e50",
+            fg="#ecf0f1"
+        ).pack(side=tk.LEFT, padx=10)
+
+        tk.Label(
+            score_frame,
+            text="Ties:",
+            font=score_font,
+            bg="#2c3e50",
+            fg="#ecf0f1"
+        ).pack(side=tk.LEFT, padx=20)
+
+        self.ties_score_label = tk.Label(
+            score_frame,
+            text="0",
+            font=score_font,
+            bg="#2c3e50",
+            fg="#f39c12"
+        )
+        self.ties_score_label.pack(side=tk.LEFT, padx=5)
         
         # Buttons frame
         button_frame = tk.Frame(self.root, bg="#2c3e50")
@@ -253,14 +279,17 @@ class RockPaperScissorGame:
         else:
             result_message = "It's a Tie! 🤝"
             self.result_label.config(text=result_message, fg="#f39c12")
+            self.ties_score += 1
         
         # Update score labels
         self.player_score_label.config(text=str(self.player_score))
         self.computer_score_label.config(text=str(self.computer_score))
+        self.ties_score_label.config(text=str(self.ties_score))
     
     def reset_score(self):
         self.player_score = 0
         self.computer_score = 0
+        self.ties_score = 0
         self.player_score_label.config(text="0")
         self.computer_score_label.config(text="0")
         self.player_choice_label.config(text="-")
