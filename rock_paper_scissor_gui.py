@@ -42,7 +42,7 @@ class RockPaperScissorGame:
             font=score_font,
             bg="#2c3e50",
             fg="#ecf0f1"
-        ).pack(side=tk.LEFT, padx=20)
+        ).pack(side=tk.LEFT, padx=15)
         
         self.player_score_label = tk.Label(
             score_frame,
@@ -51,7 +51,7 @@ class RockPaperScissorGame:
             bg="#2c3e50",
             fg="#27ae60"
         )
-        self.player_score_label.pack(side=tk.LEFT, padx=5)
+        self.player_score_label.pack(side=tk.LEFT, padx=2.5)
         
         tk.Label(
             score_frame,
@@ -59,7 +59,7 @@ class RockPaperScissorGame:
             font=score_font,
             bg="#2c3e50",
             fg="#ecf0f1"
-        ).pack(side=tk.LEFT, padx=10)
+        ).pack(side=tk.LEFT, padx=7.5)
         
         tk.Label(
             score_frame,
@@ -67,7 +67,7 @@ class RockPaperScissorGame:
             font=score_font,
             bg="#2c3e50",
             fg="#ecf0f1"
-        ).pack(side=tk.LEFT, padx=20)
+        ).pack(side=tk.LEFT, padx=15)
         
         self.computer_score_label = tk.Label(
             score_frame,
@@ -76,7 +76,7 @@ class RockPaperScissorGame:
             bg="#2c3e50",
             fg="#e74c3c"
         )
-        self.computer_score_label.pack(side=tk.LEFT, padx=5)
+        self.computer_score_label.pack(side=tk.LEFT, padx=2.5)
 
         tk.Label(
             score_frame,
@@ -84,7 +84,7 @@ class RockPaperScissorGame:
             font=score_font,
             bg="#2c3e50",
             fg="#ecf0f1"
-        ).pack(side=tk.LEFT, padx=10)
+        ).pack(side=tk.LEFT, padx=7.5)
 
         tk.Label(
             score_frame,
@@ -92,7 +92,7 @@ class RockPaperScissorGame:
             font=score_font,
             bg="#2c3e50",
             fg="#ecf0f1"
-        ).pack(side=tk.LEFT, padx=20)
+        ).pack(side=tk.LEFT, padx=15)
 
         self.ties_score_label = tk.Label(
             score_frame,
@@ -101,7 +101,7 @@ class RockPaperScissorGame:
             bg="#2c3e50",
             fg="#f39c12"
         )
-        self.ties_score_label.pack(side=tk.LEFT, padx=5)
+        self.ties_score_label.pack(side=tk.LEFT, padx=2.5)
         
         # Buttons frame
         button_frame = tk.Frame(self.root, bg="#2c3e50")
